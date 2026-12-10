@@ -2,8 +2,7 @@ import resolve from "@rollup/plugin-node-resolve";
 import commonjs from "@rollup/plugin-commonjs";
 import typescript from "@rollup/plugin-typescript";
 import dts from "rollup-plugin-dts";
-
-const external = ["react", "react-dom"];
+const external = ["react", "react-dom", "styled-components"];
 
 export default [
   {
@@ -12,12 +11,12 @@ export default [
       {
         file: "dist/index.js",
         format: "es",
-        sourcemap: true,
+        // sourcemap: true,
       },
       {
         file: "dist/index.cjs",
         format: "cjs",
-        sourcemap: true,
+        // sourcemap: true,
       },
     ],
     external,
