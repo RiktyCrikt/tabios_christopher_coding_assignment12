@@ -1,0 +1,22 @@
+# Dependencies
+**/node_modules
+
+# Generated build files
+/dist
+/types
+**/build
+**/storybook-static
+
+# Testing files
+**/coverage
+**/.vitest
+
+# Git files
+.git
+**/.gitignore
+
+# Previously packaged libraries
+**/*.tgz
+
+# Log files
+**/*.log

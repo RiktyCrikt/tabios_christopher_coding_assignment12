@@ -1,8 +1,27 @@
+# Dependencies
 node_modules/
-dist/
-types/
+
+# Generated build files
+/dist/
+/types/
+build/
+storybook-static/
+
+# Testing files
+coverage/
+.vitest/
+
+# Packaged component libraries
+*.tgz
+
+# Environment files
 .env
-.env.*
-!.env.example
-*storybook.log
-storybook-static
+.env.local
+.env.*.local
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
